@@ -1,0 +1,13 @@
+[project]
+name = "riel-studio-nodes"
+description = "Riel Studio's own nodes for ComfyUI: a workflow saved in Riel Studio opens with every node and wire drawn."
+version = "1.0.0"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/RielUniverse/riel-studio-nodes"
+
+[tool.comfy]
+PublisherId = "rielstudio"
+DisplayName = "Riel Studio Nodes"
+Icon = ""
